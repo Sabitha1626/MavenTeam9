@@ -1,212 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="4" failed="1" skipped="0">
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-10T00:18:08 IST" name="OrangeHRM Suite" finished-at="2026-04-10T00:19:19 IST" duration-ms="70510">
+  <suite started-at="2026-04-16T13:51:54 IST" name="OrangeHRM Suite" finished-at="2026-04-16T13:52:55 IST" duration-ms="61678">
     <groups>
     </groups>
-    <test started-at="2026-04-10T00:18:08 IST" name="Login Test" finished-at="2026-04-10T00:18:27 IST" duration-ms="18453">
+    <test started-at="2026-04-16T13:51:54 IST" name="Login Test" finished-at="2026-04-16T13:52:04 IST" duration-ms="9768">
       <class name="tests.LoginTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@2d3379b4]" started-at="2026-04-10T00:18:08 IST" name="setup" finished-at="2026-04-10T00:18:14 IST" duration-ms="5876" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@2d3379b4]" started-at="2026-04-16T13:51:54 IST" name="setup" finished-at="2026-04-16T13:52:00 IST" duration-ms="6509" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="loginTest()[pri:0, instance:tests.LoginTest@2d3379b4]" started-at="2026-04-10T00:18:14 IST" name="loginTest" finished-at="2026-04-10T00:18:16 IST" duration-ms="2402" status="PASS">
+        <test-method signature="loginTest()[pri:0, instance:tests.LoginTest@2d3379b4]" started-at="2026-04-16T13:52:00 IST" name="loginTest" finished-at="2026-04-16T13:52:03 IST" duration-ms="2985" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2d3379b4]" started-at="2026-04-10T00:18:16 IST" name="tearDown" finished-at="2026-04-10T00:18:27 IST" duration-ms="10130" status="FAIL">
-          <exception class="org.openqa.selenium.WebDriverException">
-            <message>
-              <![CDATA[Timed out waiting for driver server to shutdown.
-Build info: version: '4.18.1', revision: 'b1d3319b48'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [77d213b83a2f27e1799ec181b537a033, quit {}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65039}, goog:processID: 25148, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65039/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 77d213b83a2f27e1799ec181b537a033]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.WebDriverException: Timed out waiting for driver server to shutdown.
-Build info: version: '4.18.1', revision: 'b1d3319b48'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [77d213b83a2f27e1799ec181b537a033, quit {}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65039}, goog:processID: 25148, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65039/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 77d213b83a2f27e1799ec181b537a033
-at org.openqa.selenium.remote.service.DriverService.stop(DriverService.java:309)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:161)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:596)
-at org.openqa.selenium.remote.RemoteWebDriver.quit(RemoteWebDriver.java:434)
-at org.openqa.selenium.chromium.ChromiumDriver.quit(ChromiumDriver.java:432)
-at tests.LoginTest.tearDown(LoginTest.java:46)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
-at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:229)
-at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:215)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:131)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: org.openqa.selenium.net.UrlChecker$TimeoutException: Timed out waiting for http://localhost:25015/shutdown to become unavailable after 3004 ms
-at org.openqa.selenium.net.UrlChecker.waitUntilUnavailable(UrlChecker.java:140)
-at org.openqa.selenium.remote.service.DriverService.stop(DriverService.java:300)
-... 32 more
-Caused by: java.util.concurrent.TimeoutException
-at java.base/java.util.concurrent.FutureTask.get(FutureTask.java:204)
-at org.openqa.selenium.net.UrlChecker.waitUntilUnavailable(UrlChecker.java:137)
-... 33 more
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.WebDriverException -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2d3379b4]" started-at="2026-04-16T13:52:03 IST" name="tearDown" finished-at="2026-04-16T13:52:04 IST" duration-ms="238" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.LoginTest -->
     </test> <!-- Login Test -->
-    <test started-at="2026-04-10T00:18:27 IST" name="Admin Test" finished-at="2026-04-10T00:18:39 IST" duration-ms="12720">
+    <test started-at="2026-04-16T13:52:04 IST" name="Admin Test" finished-at="2026-04-16T13:52:21 IST" duration-ms="17216">
       <class name="tests.AdminTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AdminTest@477b4cdf]" started-at="2026-04-10T00:18:27 IST" name="setup" finished-at="2026-04-10T00:18:33 IST" duration-ms="6746" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AdminTest@477b4cdf]" started-at="2026-04-16T13:52:04 IST" name="setup" finished-at="2026-04-16T13:52:14 IST" duration-ms="10606" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="addUserTest()[pri:0, instance:tests.AdminTest@477b4cdf]" started-at="2026-04-10T00:18:33 IST" name="addUserTest" finished-at="2026-04-10T00:18:39 IST" duration-ms="5689" status="PASS">
+        <test-method signature="addUserTest()[pri:0, instance:tests.AdminTest@477b4cdf]" started-at="2026-04-16T13:52:14 IST" name="addUserTest" finished-at="2026-04-16T13:52:21 IST" duration-ms="6389" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addUserTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AdminTest@477b4cdf]" started-at="2026-04-10T00:18:39 IST" name="tearDown" finished-at="2026-04-10T00:18:39 IST" duration-ms="280" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AdminTest@477b4cdf]" started-at="2026-04-16T13:52:21 IST" name="tearDown" finished-at="2026-04-16T13:52:21 IST" duration-ms="214" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.AdminTest -->
     </test> <!-- Admin Test -->
-    <test started-at="2026-04-10T00:18:39 IST" name="PIM Test" finished-at="2026-04-10T00:18:55 IST" duration-ms="15402">
+    <test started-at="2026-04-16T13:52:21 IST" name="PIM Test" finished-at="2026-04-16T13:52:32 IST" duration-ms="10986">
       <class name="tests.PimTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.PimTest@3eb738bb]" started-at="2026-04-10T00:18:39 IST" name="setup" finished-at="2026-04-10T00:18:48 IST" duration-ms="8398" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.PimTest@3eb738bb]" started-at="2026-04-16T13:52:21 IST" name="setup" finished-at="2026-04-16T13:52:27 IST" duration-ms="6677" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="addEmployeeTest()[pri:0, instance:tests.PimTest@3eb738bb]" started-at="2026-04-10T00:18:48 IST" name="addEmployeeTest" finished-at="2026-04-10T00:18:54 IST" duration-ms="6799" status="FAIL">
-          <exception class="org.openqa.selenium.ElementClickInterceptedException">
-            <message>
-              <![CDATA[element click intercepted: Element <button data-v-10d463b7="" data-v-304890b0="" type="submit" class="oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space">...</button> is not clickable at point (1402, 491). Other element would receive the click: <div data-v-d5bfe35b="" class="oxd-form-loader">...</div>
-  (Session info: chrome=146.0.7680.178)
-Build info: version: '4.18.1', revision: 'b1d3319b48'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [73e24efd536c60971c9b1a5718313949, clickElement {id=f.954BF333C4AB43FE9F66A4D3A9AF0270.d.11A543C41D4F4C1F885970B15688CEC1.e.93}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57344}, goog:processID: 24620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57344/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (73e24efd536c60971c9b1a5718313949)] -> xpath: //button[@type='submit']]
-Session ID: 73e24efd536c60971c9b1a5718313949]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button data-v-10d463b7="" data-v-304890b0="" type="submit" class="oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space">...</button> is not clickable at point (1402, 491). Other element would receive the click: <div data-v-d5bfe35b="" class="oxd-form-loader">...</div>
-  (Session info: chrome=146.0.7680.178)
-Build info: version: '4.18.1', revision: 'b1d3319b48'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [73e24efd536c60971c9b1a5718313949, clickElement {id=f.954BF333C4AB43FE9F66A4D3A9AF0270.d.11A543C41D4F4C1F885970B15688CEC1.e.93}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57344}, goog:processID: 24620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57344/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (73e24efd536c60971c9b1a5718313949)] -> xpath: //button[@type='submit']]
-Session ID: 73e24efd536c60971c9b1a5718313949
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-at pages.PimPage.addEmployee(PimPage.java:54)
-at tests.PimTest.addEmployeeTest(PimTest.java:66)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+        <test-method signature="addEmployeeTest()[pri:0, instance:tests.PimTest@3eb738bb]" started-at="2026-04-16T13:52:27 IST" name="addEmployeeTest" finished-at="2026-04-16T13:52:32 IST" duration-ms="4111" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addEmployeeTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PimTest@3eb738bb]" started-at="2026-04-10T00:18:54 IST" name="tearDown" finished-at="2026-04-10T00:18:55 IST" duration-ms="200" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PimTest@3eb738bb]" started-at="2026-04-16T13:52:32 IST" name="tearDown" finished-at="2026-04-16T13:52:32 IST" duration-ms="194" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.PimTest -->
     </test> <!-- PIM Test -->
-    <test started-at="2026-04-10T00:18:55 IST" name="Recruitment Test" finished-at="2026-04-10T00:19:10 IST" duration-ms="15552">
+    <test started-at="2026-04-16T13:52:32 IST" name="Recruitment Test" finished-at="2026-04-16T13:52:43 IST" duration-ms="11642">
       <class name="tests.RecruitmentTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.RecruitmentTest@179ece50]" started-at="2026-04-10T00:18:55 IST" name="setup" finished-at="2026-04-10T00:19:03 IST" duration-ms="8804" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.RecruitmentTest@179ece50]" started-at="2026-04-16T13:52:32 IST" name="setup" finished-at="2026-04-16T13:52:39 IST" duration-ms="7411" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="addCandidateTest()[pri:0, instance:tests.RecruitmentTest@179ece50]" started-at="2026-04-10T00:19:03 IST" name="addCandidateTest" finished-at="2026-04-10T00:19:09 IST" duration-ms="5112" status="PASS">
+        <test-method signature="addCandidateTest()[pri:0, instance:tests.RecruitmentTest@179ece50]" started-at="2026-04-16T13:52:39 IST" name="addCandidateTest" finished-at="2026-04-16T13:52:43 IST" duration-ms="3951" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addCandidateTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RecruitmentTest@179ece50]" started-at="2026-04-10T00:19:09 IST" name="tearDown" finished-at="2026-04-10T00:19:10 IST" duration-ms="1632" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RecruitmentTest@179ece50]" started-at="2026-04-16T13:52:43 IST" name="tearDown" finished-at="2026-04-16T13:52:43 IST" duration-ms="275" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.RecruitmentTest -->
     </test> <!-- Recruitment Test -->
-    <test started-at="2026-04-10T00:19:10 IST" name="Logout Test" finished-at="2026-04-10T00:19:19 IST" duration-ms="8331">
+    <test started-at="2026-04-16T13:52:43 IST" name="Logout Test" finished-at="2026-04-16T13:52:55 IST" duration-ms="11993">
       <class name="tests.LogoutTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LogoutTest@62ddbd7e]" started-at="2026-04-10T00:19:10 IST" name="setup" finished-at="2026-04-10T00:19:17 IST" duration-ms="6541" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LogoutTest@62ddbd7e]" started-at="2026-04-16T13:52:43 IST" name="setup" finished-at="2026-04-16T13:52:53 IST" duration-ms="10033" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="logoutTest()[pri:0, instance:tests.LogoutTest@62ddbd7e]" started-at="2026-04-10T00:19:17 IST" name="logoutTest" finished-at="2026-04-10T00:19:18 IST" duration-ms="1574" status="PASS">
+        <test-method signature="logoutTest()[pri:0, instance:tests.LogoutTest@62ddbd7e]" started-at="2026-04-16T13:52:53 IST" name="logoutTest" finished-at="2026-04-16T13:52:55 IST" duration-ms="1764" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logoutTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LogoutTest@62ddbd7e]" started-at="2026-04-10T00:19:18 IST" name="tearDown" finished-at="2026-04-10T00:19:19 IST" duration-ms="212" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LogoutTest@62ddbd7e]" started-at="2026-04-16T13:52:55 IST" name="tearDown" finished-at="2026-04-16T13:52:55 IST" duration-ms="194" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

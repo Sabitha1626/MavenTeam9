@@ -1,31 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
-<suite name="OrangeHRM Suite">
+<suite name="OrangeHRM Suite" verbose="2" parallel="false" thread-count="1">
 
+    <!-- 🔥 Smoke Tests (Critical Path) -->
     <test name="Login Test">
         <classes>
             <class name="tests.LoginTest"/>
         </classes>
     </test>
 
+    <!-- 🔥 Admin Module Tests -->
     <test name="Admin Test">
         <classes>
             <class name="tests.AdminTest"/>
         </classes>
     </test>
 
+    <!-- 🔥 PIM Module Tests -->
     <test name="PIM Test">
         <classes>
             <class name="tests.PimTest"/>
         </classes>
     </test>
 
+    <!-- 🔥 Recruitment Module Tests -->
     <test name="Recruitment Test">
         <classes>
             <class name="tests.RecruitmentTest"/>
         </classes>
     </test>
 
+    <!-- 🔥 Teardown -->
     <test name="Logout Test">
         <classes>
             <class name="tests.LogoutTest"/>
