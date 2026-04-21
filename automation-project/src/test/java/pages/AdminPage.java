@@ -77,4 +77,5 @@ public class AdminPage {
         // ✅ Save
         wait.until(ExpectedConditions.elementToBeClickable(saveBtn)).click();
     }
+    
 }
